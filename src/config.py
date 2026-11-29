@@ -13,7 +13,8 @@ class Settings(BaseSettings):
     BATCH_SIZE : int
     EPOCHS : int
     LR : float
-    
+
+    DATA_PATH : str
     
     model_config = SettingsConfigDict(
         env_file=PROJECT_ROOT / ".env",
