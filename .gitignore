@@ -3,7 +3,7 @@ __pycache__/
 *.py[codz]
 *$py.class
 docs/
-data/raw/*
+data/raw/reviews.tsv.tx
 data/splits/train_set.csv
 # C extensions
 *.so
