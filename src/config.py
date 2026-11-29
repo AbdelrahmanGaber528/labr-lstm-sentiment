@@ -6,7 +6,7 @@ PROJECT_ROOT = Path(__name__).resolve().parents[0]
 class Settings(BaseSettings):
     
     MODEL_NAME : str = "BiLSTM"
-    
+    PAPER_TITLE : str = "BENCHMARKING LIGHT GBM AND B I LSTM FOR SENTIMENT ANALYSIS ON INDONESIAN E-COMMERCE REVIEWS"
     HIDDEN_SIZE : int
     EMBEDDING_DIM : int
     DROPOUT : int

@@ -1,0 +1,5 @@
+numpy~=2.5.4
+torch~=2.14.1+cpu
+pytest~=9.2.0
+nltk~=3.10.4
+pydantic-settings~=2.15.0
