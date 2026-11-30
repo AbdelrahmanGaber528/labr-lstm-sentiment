@@ -1,5 +1,4 @@
 from torch import Tensor
-from typing import override
 import torch
 import torch.nn as nn
 
@@ -41,7 +40,6 @@ class BiLSTM(nn.Module):
         )
 
 
-    @override
     def forward(self, x: torch.Tensor) -> torch.Tensor:
 
         embed_x: torch.Tensor = self.dropout(self.embedding(x))
