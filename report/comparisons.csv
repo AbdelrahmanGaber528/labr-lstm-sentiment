@@ -1,3 +1,29 @@
-IDSeedModelEmbedding DimHidden SizeNum LayersDropoutBidirectionalLearning RateOptimizerClass Weighted ?Best Train LossValidation AccuracyValidation F1 AccuracyValidation F1 NeuralValidation Recall NeuralValidation Precision NeuralValidation F1 NegativeValidation Recall NegativeValidation Precision NegativeValidation F1 Positive Validation Recall PositiveValidation Precision PositiveTest AccuracyTest F1 NegativeTest F1 NeuralTest F1 Positive
-1
-2
+IDPreprocess TechniquesEmbedding DimHidden SizeNum LayersLearning RateClass Weighted ?Train LossValidation AccuracyValidation F1 NeuralValidation Recall NeuralValidation Precision NeuralValidation F1 NegativeValidation Recall NegativeValidation Precision NegativeValidation F1 Positive Validation Recall PositiveValidation Precision PositiveTest AccuracyTest F1 NegativeTest F1 NeuralTest F1 Positive
+1CUSTOM1286411.00E-03FALSE0.410.680.30.270.350.440.370.530.820.870.770.690.450.30.82
+2EXACT_PAPER30012811.00E-03FALSE
+3EXACT_PAPER30012831.00E-03FALSE
+4CUSTOM1286421.00E-03FALSE0.370.70.280.230.360.460.390.560.820.890.770.70.460.280.82
+5CUSTOM30012831.00E-03FALSE0.220.680.30.270.350.440.370.530.820.870.770.690.450.30.82
+6EXACT_PAPER1286411.00E-03FALSE0.10.690.240.180.350.40.310.560.820.910.750.70.40.260.83
+7
+8
+9
+10
+
+
+
+
+
+
+Constant FactorsValue
+Model BILSTM
+Seed42
+Epochs20
+Dropout0.3
+Bidirectional TRUE
+Output Size3 Classes
+Max Length100 token
+Batch Size32 / 64
+OptimizerAdam , AdamW
+Vocabulary Size28962
+Loss FunctionCrossEntropyLoss
