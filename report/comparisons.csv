@@ -1,0 +1,3 @@
+IDSeedModelEmbedding DimHidden SizeNum LayersDropoutBidirectionalLearning RateOptimizerClass Weighted ?Best Train LossValidation AccuracyValidation F1 AccuracyValidation F1 NeuralValidation Recall NeuralValidation Precision NeuralValidation F1 NegativeValidation Recall NegativeValidation Precision NegativeValidation F1 Positive Validation Recall PositiveValidation Precision PositiveTest AccuracyTest F1 NegativeTest F1 NeuralTest F1 Positive
+1
+2
