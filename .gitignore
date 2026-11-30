@@ -3,6 +3,7 @@ __pycache__/
 *.py[codz]
 *$py.class
 docs/
+report/.~lock.comparisons.*
 data/raw/reviews.tsv.txt
 # C extensions
 *.so
