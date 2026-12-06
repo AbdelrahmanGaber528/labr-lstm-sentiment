@@ -58,7 +58,7 @@ def paper_process_comment(comment: str) -> list[str]:
 
     text : str = comment.lower()
     
-    text = URL_PATTERN.sub(" رابط ", comment)
+    text = URL_PATTERN.sub(" رابط ", text)
     text = IP_PATTERN.sub(" عنوان ", text)
     text = EMOJI_PATTERN.sub(" ", text)
     text = PUNCT_PATTERN.sub(" ", text)
