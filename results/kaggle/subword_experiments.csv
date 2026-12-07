@@ -1,0 +1,7 @@
+name,seed,note,val_macro_f1,val_accuracy,f1_neg,f1_neu,f1_pos,recall_neu,precision_neu,best_epoch,last_epoch_macro_f1,params,vocab,minutes,mode,subword,keep_neg,dedup,max_len,embed,hidden,layers,packing,spatial,pooling,pretrained,class_w,opt,lr,batch
+N1_norm,42,E3 + letter normalization only (no stemming); stopwords removed before normalizing,0.5428,0.6986,0.4761,0.3231,0.8292,0.2861,0.3712,11,0.5369,1379971,10002,6.1,norm,0,True,True,100,128,64,1,True,True,last,False,False,adam,0.001,32
+S1_spm8k,42,E3 with SentencePiece unigram 8k pieces instead of words (paper cleaning),0.553,0.7029,0.5039,0.3265,0.8285,0.2809,0.3897,17,0.5422,1123843,8001,7.5,paper,8000,True,True,150,128,64,1,True,True,last,False,False,adam,0.001,32
+S2_norm_spm8k,42,N1 + SentencePiece 8k,0.5525,0.7057,0.5099,0.3131,0.8345,0.2723,0.3682,11,0.5487,1123971,8002,7.4,norm,8000,True,True,150,128,64,1,True,True,last,False,False,adam,0.001,32
+S3_norm_spm16k,42,S2 with 16k pieces,0.5483,0.7164,0.5221,0.2819,0.8409,0.2113,0.4234,7,0.5367,2147843,16001,7.5,norm,16000,True,True,150,128,64,1,True,True,last,False,False,adam,0.001,32
+S4_norm_spm8k_meanmax,42,S2 + mean/max pooling,0.5643,0.721,0.5114,0.3388,0.8428,0.2921,0.4033,14,0.5493,1124355,8002,9.6,norm,8000,True,True,150,128,64,1,True,True,mean_max,False,False,adam,0.001,32
+S5_norm_bpe8k,42,S2 with BPE instead of unigram,0.5574,0.7089,0.5091,0.3285,0.8348,0.2809,0.3954,10,0.5499,1124099,8003,7.4,norm,8000,True,True,150,128,64,1,True,True,last,False,False,adam,0.001,32

@@ -1,0 +1,9 @@
+name,seed,note,val_macro_f1,val_accuracy,f1_neg,f1_neu,f1_pos,recall_neu,precision_neu,best_epoch,last_epoch_macro_f1,params,vocab,minutes,mode,keep_neg,dedup,max_len,embed,hidden,layers,packing,spatial,pooling,pretrained,class_w,opt,lr,batch
+R0_paper,42,"paper settings + original bugs (no packing, negations dropped); vocab 10k -> ~1.4M params like the paper",0.5323,0.6967,0.4596,0.3096,0.8277,0.2655,0.3714,15,0.5187,1379971,10002,2.4,paper,False,True,100,128,64,1,False,True,last,False,False,adam,0.001,32
+E2_keepneg,42,R0 + keep negation words,0.5311,0.7132,0.4693,0.2846,0.8392,0.2191,0.4061,13,0.5232,1379971,10002,2.3,paper,True,True,100,128,64,1,False,True,last,False,False,adam,0.001,32
+E3_packing,42,E2 + packing (LSTM stops at the real last word),0.5422,0.702,0.4651,0.3309,0.8306,0.2887,0.3875,14,0.5238,1379971,10002,6.4,paper,True,True,100,128,64,1,True,True,last,False,False,adam,0.001,32
+E3b_packing_fullvocab,42,E3 with the full train vocabulary (like the old code),0.5417,0.6672,0.4708,0.3531,0.8011,0.3832,0.3275,14,0.5345,27285379,212388,11.0,paper,True,True,100,128,64,1,True,True,last,False,False,adam,0.001,32
+E6_classw,42,E3 + balanced class weights,0.5376,0.6569,0.4456,0.3744,0.7927,0.4218,0.3365,18,0.5331,1379971,10002,6.4,paper,True,True,100,128,64,1,True,True,last,False,True,adam,0.001,32
+E7_len200,42,E3 + max length 200,0.5452,0.7082,0.4666,0.3343,0.8346,0.2869,0.4005,14,0.5344,1379971,10002,8.9,paper,True,True,200,128,64,1,True,True,last,False,False,adam,0.001,32
+E9_meanmax,42,E3 + mean/max pooling over all real time steps,0.5492,0.7064,0.4937,0.3203,0.8335,0.2706,0.3923,16,0.5386,1380355,10002,8.9,paper,True,True,100,128,64,1,True,True,mean_max,False,False,adam,0.001,32
+E_custom,42,E3 with the custom preprocessing (normalization + ISRI stemming),0.5554,0.7119,0.5105,0.3185,0.8371,0.2741,0.3802,14,0.5468,1379971,10002,6.5,custom,True,True,100,128,64,1,True,True,last,False,False,adam,0.001,32
