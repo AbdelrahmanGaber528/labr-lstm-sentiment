@@ -52,7 +52,7 @@ coverage.xml
 *.lcov
 .hypothesis/
 .pytest_cache/
-cover/
+/cover/
 
 # Translations
 *.mo
@@ -225,3 +225,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# experiments
+data/cache/
+/runs/
+.venv/
+kaggle/_build/
+kaggle_runs/
+
+# PDF copies in the project root (sent by hand, not committed)
+/*.pdf
