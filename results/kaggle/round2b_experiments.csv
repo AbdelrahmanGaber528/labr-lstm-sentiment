@@ -1,0 +1,7 @@
+name,seed,note,val_macro_f1,val_accuracy,f1_neg,f1_neu,f1_pos,recall_neu,precision_neu,best_epoch,last_epoch_macro_f1,params,vocab,minutes,mode,subword,keep_neg,dedup,max_len,embed,hidden,layers,packing,spatial,pooling,pretrained,class_w,opt,lr,batch
+E3_packing_s1,1,"E3 again, seed 1 (noise check)",0.5426,0.7122,0.4742,0.3157,0.8378,0.256,0.4116,7,0.5376,1379971,10002,6.3,paper,0,True,True,100,128,64,1,True,True,last,False,False,adam,0.001,32
+E3_packing_s2,2,"E3 again, seed 2 (noise check)",0.5469,0.7,0.4842,0.3268,0.8296,0.2844,0.384,14,0.5334,1379971,10002,6.3,paper,0,True,True,100,128,64,1,True,True,last,False,False,adam,0.001,32
+C1_custom_meanmax,42,E_custom + mean/max pooling,0.5596,0.7055,0.4973,0.3499,0.8315,0.3179,0.3891,16,0.5399,1380355,10002,8.5,custom,0,True,True,100,128,64,1,True,True,mean_max,False,False,adam,0.001,32
+C2_custom_meanmax_len200,42,C1 + max length 200,0.5619,0.7119,0.4943,0.3571,0.8343,0.329,0.3904,14,0.5535,1380355,10002,11.0,custom,0,True,True,200,128,64,1,True,True,mean_max,False,False,adam,0.001,32
+C2_s1,1,"C2 again, seed 1",0.5546,0.7179,0.5509,0.2716,0.8413,0.2105,0.3828,7,0.5305,1380355,10002,10.9,custom,0,True,True,200,128,64,1,True,True,mean_max,False,False,adam,0.001,32
+C2_s2,2,"C2 again, seed 2",0.557,0.7194,0.5264,0.3026,0.842,0.2423,0.4029,13,0.5518,1380355,10002,11.3,custom,0,True,True,200,128,64,1,True,True,mean_max,False,False,adam,0.001,32
