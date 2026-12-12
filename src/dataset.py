@@ -2,7 +2,7 @@ from typing import override
 import numpy as np
 import torch
 from torch.utils.data import Dataset
-from src.process_data import tokens_to_ids, pad_or_truncate
+from src.preprocessing import tokens_to_ids, pad_or_truncate
 
 
 class BookDataset(Dataset[tuple[torch.Tensor, torch.Tensor]]):
