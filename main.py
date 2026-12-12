@@ -47,7 +47,7 @@ def predict(text: str) -> dict:
     device = pipeline["device"]
     preprocess_fn = pipeline["preprocess_fn"]
 
-    tokens = preprocess_fn(comment=text, source="paper")
+    tokens = preprocess_fn(comment=text, source="custom")
     ids = pad_or_truncate(tokens_to_ids(tokens, vocab), max_length)
 
     x = torch.tensor([ids], dtype=torch.long, device=device)
