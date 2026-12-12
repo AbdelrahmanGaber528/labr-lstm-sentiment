@@ -1,9 +1,9 @@
 from src.models import BiLSTM
-from src.process_data import process_comment , tokens_to_ids , pad_or_truncate
+from src.preprocessing import process_comment , tokens_to_ids , pad_or_truncate
 import streamlit as st
 import torch
 
-MODEL_PATH = "data/" # put it in data folder , when download from kaggle
+MODEL_PATH = "data/bilstm_labr_model.pt" # put it in data folder , when download from kaggle
 LABEL_NAMES = {0: "Negative", 1: "Neutral", 2: "Positive"}
 
 
