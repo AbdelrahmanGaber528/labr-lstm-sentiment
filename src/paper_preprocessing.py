@@ -1,6 +1,7 @@
 import re
 from nltk.corpus import stopwords
 from nltk.tokenize import RegexpTokenizer
+import nltk
 
 nltk.download("stopwords", quiet=True)
 
