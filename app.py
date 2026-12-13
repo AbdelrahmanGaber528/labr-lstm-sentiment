@@ -1,7 +1,7 @@
 import streamlit as st
 from main import predict
 
-st.set_page_config(page_title="LABR Book Review Sentiment",layout="centered")
+st.set_page_config(page_title="LABR Book Review Sentiment",layout="centered",page_icon="report/assets/study.png")
 
 # Light RTL helper for Arabic text display
 st.markdown(
@@ -30,7 +30,7 @@ col1, col2, col3 = st.columns(3)
 if col1.button("مراجعة سلبية", use_container_width=True):
     st.session_state["review_input"] = "الكتاب ممل جداً والأسلوب ضعيف ولم أستطع إكماله."
 if col2.button("مراجعة محايدة", use_container_width=True):
-    st.session_state["review_input"] = "الكتاب متوسط، بعض الفصول جيدة وأخرى عادية جداً."
+    st.session_state["review_input"] = "الكتاب جيد الي حد ما"
 if col3.button("مراجعة إيجابية", use_container_width=True):
     st.session_state["review_input"] = "رواية رائعة وممتعة للغاية، أنصح بقراءتها بشدة!"
 
@@ -66,12 +66,6 @@ if st.button("Analyze Review", type="primary", use_container_width=True):
                 for cls_name, prob in probs.items():
                     st.write(f"**{cls_name}:** {prob * 100:.2f}%")
                     st.progress(prob)
-
-                with st.expander("View Preprocessed Tokens"):
-                    st.markdown(
-                        f"<div class='rtl-box'>{' • '.join(result['tokens']) if result['tokens'] else 'No tokens'}</div>",
-                        unsafe_allow_html=True,
-                    )
 
             except Exception as e:
                 st.error(f"Prediction failed: {e}")
