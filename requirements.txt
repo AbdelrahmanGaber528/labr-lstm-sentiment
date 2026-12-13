@@ -1,7 +1,6 @@
 numpy~=2.5.4
-pytest~=9.2.0
-torch==2.14.1+cpu
 nltk~=3.10.4
+torch==2.14.1
 pydantic-settings~=2.15.0
 scikit-learn
 pandas
