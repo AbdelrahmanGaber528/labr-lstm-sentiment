@@ -12,6 +12,7 @@ A PyTorch BiLSTM that classifies Arabic book reviews into three classes: negativ
   - [Option 1: Streamlit web app](#option-1-streamlit-web-app)
   - [Option 2: Python script or REPL](#option-2-python-script-or-repl)
   - [Option 3: Kaggle notebook](#option-3-kaggle-notebook)
+  - [Option 4: Cloud Demo](#option-4-deployment-demo)
 - [Quick test](#quick-test)
 - [How prediction works](#how-prediction-works)
 - [Model and training configuration](#model-and-training-configuration)
@@ -205,7 +206,7 @@ Notebook: `sentiment-analysis-labr-dl-kaggle.ipynb`
 4. Run all cells in order. Training runs for 20 epochs.
 5. When training ends, the checkpoint `bilstm_labr_model.pt` is written to `/kaggle/working`. Download it from the output files.
 
-### Option 3: Deployment Demo
+### Option 4: Deployment Demo
 link to demo : https://book-reviews-sentiment-analysis.streamlit.app/
 
 ## Quick test
