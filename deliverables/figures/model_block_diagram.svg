@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1400" viewBox="0 0 1400 980" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">BiLSTM model architectures</title>
+  <desc id="desc">Side-by-side flows for the paper re-implementation and the improved model. Navy outlines mark the modified blocks in the improved model.</desc>
+  <rect width="1400" height="980" fill="white"/>
+  <text x="48" y="64" fill="#1F3A5F" font-size="40" font-weight="700">BiLSTM model architectures</text>
+  <g>
+  <rect x="48" y="88" width="628" height="50" rx="4" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="66" y="120" fill="white" font-size="24" font-weight="650">(a) Paper model · re-implementation</text>
+  <g>
+  <rect x="48" y="153" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="66" y="189" fill="#20252C" font-size="22" font-weight="650">Input token IDs</text>
+  <text x="98" y="234" fill="#20252C" font-size="17" font-weight="400">batch × 100</text>
+  <path d="M74 216 L74 244 M67.636 237.636 L74 244 L80.364 237.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="48" y="247" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="66" y="273" fill="#20252C" font-size="22" font-weight="650">Embedding · 10,002 × 128</text>
+  <text x="66" y="295" fill="#20252C" font-size="17" font-weight="400">1,280,256 parameters</text>
+  <text x="98" y="328" fill="#20252C" font-size="17" font-weight="400">batch × 100 × 128</text>
+  <path d="M74 310 L74 338 M67.636 331.636 L74 338 L80.364 331.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="48" y="341" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="66" y="367" fill="#20252C" font-size="22" font-weight="650">Spatial Dropout · 0.3</text>
+  <text x="66" y="389" fill="#20252C" font-size="17" font-weight="400">Drops whole embedding channels</text>
+  <text x="98" y="422" fill="#20252C" font-size="17" font-weight="400">batch × 100 × 128</text>
+  <path d="M74 404 L74 432 M67.636 425.636 L74 432 L80.364 425.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="48" y="435" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="66" y="461" fill="#20252C" font-size="22" font-weight="650">BiLSTM · hidden size 64 per direction</text>
+  <text x="66" y="483" fill="#20252C" font-size="17" font-weight="400">99,328 parameters</text>
+  <text x="98" y="516" fill="#20252C" font-size="17" font-weight="400">batch × 64 per direction · final hidden states</text>
+  <path d="M74 498 L74 526 M67.636 519.636 L74 526 L80.364 519.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="48" y="529" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="66" y="555" fill="#20252C" font-size="22" font-weight="650">Concatenate last hidden states</text>
+  <text x="66" y="577" fill="#20252C" font-size="17" font-weight="400">One final hidden state from each direction</text>
+  <text x="98" y="610" fill="#20252C" font-size="17" font-weight="400">batch × 128</text>
+  <path d="M74 592 L74 620 M67.636 613.636 L74 620 L80.364 613.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="48" y="623" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="66" y="659" fill="#20252C" font-size="22" font-weight="650">Dropout · 0.3</text>
+  <text x="98" y="704" fill="#20252C" font-size="17" font-weight="400">batch × 128</text>
+  <path d="M74 686 L74 714 M67.636 707.636 L74 714 L80.364 707.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="48" y="717" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="66" y="743" fill="#20252C" font-size="22" font-weight="650">Dense · 128 → 3</text>
+  <text x="66" y="765" fill="#20252C" font-size="17" font-weight="400">387 parameters</text>
+  <text x="98" y="798" fill="#20252C" font-size="17" font-weight="400">batch × 3 · logits</text>
+  <path d="M74 780 L74 808 M67.636 801.636 L74 808 L80.364 801.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="48" y="811" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="66" y="837" fill="#20252C" font-size="22" font-weight="650">Softmax</text>
+  <text x="66" y="859" fill="#20252C" font-size="17" font-weight="400">Negative / Neutral / Positive</text>
+  <text x="98" y="892" fill="#20252C" font-size="17" font-weight="400">batch × 3 · class probabilities</text>
+  </g>
+  <rect x="48" y="909" width="628" height="46" rx="4" fill="#E6E9EE" stroke="none" stroke-width="1"/>
+  <text x="66" y="939" fill="#1F3A5F" font-size="22" font-weight="700">Total · 1,379,971 parameters</text>
+  <text x="437" y="939" fill="#20252C" font-size="17" font-weight="400">Paper reports ~1.5 M</text>
+  </g>
+  <g>
+  <rect x="724" y="88" width="628" height="50" rx="4" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="742" y="120" fill="white" font-size="24" font-weight="650">(b) Modified model · selected on validation (S4)</text>
+  <g>
+  <rect x="724" y="153" width="628" height="58" rx="4" fill="white" stroke="#1F3A5F" stroke-width="2"/>
+  <rect x="724" y="155" width="5" height="54" rx="2" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="742" y="179" fill="#1F3A5F" font-size="22" font-weight="650">Input SentencePiece sub-word pieces</text>
+  <text x="742" y="201" fill="#20252C" font-size="17" font-weight="400">8,002-piece vocabulary · maximum 150 pieces per review</text>
+  <text x="774" y="234" fill="#1F3A5F" font-size="17" font-weight="400">batch × 150</text>
+  <path d="M750 216 L750 244 M743.636 237.636 L750 244 L756.364 237.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="724" y="247" width="628" height="58" rx="4" fill="white" stroke="#1F3A5F" stroke-width="2"/>
+  <rect x="724" y="249" width="5" height="54" rx="2" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="742" y="273" fill="#1F3A5F" font-size="22" font-weight="650">Embedding · 8,002 × 128</text>
+  <text x="742" y="295" fill="#20252C" font-size="17" font-weight="400">1,024,256 parameters</text>
+  <text x="774" y="328" fill="#1F3A5F" font-size="17" font-weight="400">batch × 150 × 128</text>
+  <path d="M750 310 L750 338 M743.636 331.636 L750 338 L756.364 331.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="724" y="341" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="742" y="367" fill="#20252C" font-size="22" font-weight="650">Spatial Dropout · 0.3</text>
+  <text x="742" y="389" fill="#20252C" font-size="17" font-weight="400">Drops whole embedding channels</text>
+  <text x="774" y="422" fill="#20252C" font-size="17" font-weight="400">batch × 150 × 128</text>
+  <path d="M750 404 L750 432 M743.636 425.636 L750 432 L756.364 425.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="724" y="435" width="628" height="58" rx="4" fill="white" stroke="#1F3A5F" stroke-width="2"/>
+  <rect x="724" y="437" width="5" height="54" rx="2" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="742" y="461" fill="#1F3A5F" font-size="22" font-weight="650">BiLSTM · hidden size 64 per direction</text>
+  <text x="742" y="483" fill="#20252C" font-size="17" font-weight="400">Packed sequence uses real lengths and stops at the last real token</text>
+  <text x="774" y="516" fill="#1F3A5F" font-size="17" font-weight="400">batch × time × 128 · valid time steps only</text>
+  <path d="M750 498 L750 526 M743.636 519.636 L750 526 L756.364 519.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="724" y="529" width="628" height="58" rx="4" fill="white" stroke="#1F3A5F" stroke-width="2"/>
+  <rect x="724" y="531" width="5" height="54" rx="2" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="742" y="555" fill="#1F3A5F" font-size="22" font-weight="650">Mean + max pooling</text>
+  <text x="742" y="577" fill="#20252C" font-size="17" font-weight="400">Pool over all real time steps, then concatenate</text>
+  <text x="774" y="610" fill="#1F3A5F" font-size="17" font-weight="400">batch × 256</text>
+  <path d="M750 592 L750 620 M743.636 613.636 L750 620 L756.364 613.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="724" y="623" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="742" y="659" fill="#20252C" font-size="22" font-weight="650">Dropout · 0.3</text>
+  <text x="774" y="704" fill="#20252C" font-size="17" font-weight="400">batch × 256</text>
+  <path d="M750 686 L750 714 M743.636 707.636 L750 714 L756.364 707.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="724" y="717" width="628" height="58" rx="4" fill="white" stroke="#1F3A5F" stroke-width="2"/>
+  <rect x="724" y="719" width="5" height="54" rx="2" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="742" y="743" fill="#1F3A5F" font-size="22" font-weight="650">Dense · 256 → 3</text>
+  <text x="742" y="765" fill="#20252C" font-size="17" font-weight="400">771 parameters</text>
+  <text x="774" y="798" fill="#1F3A5F" font-size="17" font-weight="400">batch × 3 · logits</text>
+  <path d="M750 780 L750 808 M743.636 801.636 L750 808 L756.364 801.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+  <rect x="724" y="811" width="628" height="58" rx="4" fill="#E6E9EE" stroke="#E6E9EE" stroke-width="1"/>
+  <text x="742" y="837" fill="#20252C" font-size="22" font-weight="650">Softmax</text>
+  <text x="742" y="859" fill="#20252C" font-size="17" font-weight="400">Negative / Neutral / Positive</text>
+  <text x="774" y="892" fill="#20252C" font-size="17" font-weight="400">batch × 3 · class probabilities</text>
+  </g>
+  <rect x="724" y="909" width="628" height="46" rx="4" fill="#E6E9EE" stroke="none" stroke-width="1"/>
+  <text x="742" y="939" fill="#1F3A5F" font-size="22" font-weight="700">Total · 1,124,355 parameters</text>
+  </g>
+</svg>

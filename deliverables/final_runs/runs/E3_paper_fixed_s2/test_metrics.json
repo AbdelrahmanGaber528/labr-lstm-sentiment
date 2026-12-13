@@ -1,0 +1,32 @@
+{
+  "accuracy": 0.6985343104596935,
+  "macro_f1": 0.5484092802658314,
+  "precision_Negative": 0.523876404494382,
+  "recall_Negative": 0.47215189873417723,
+  "f1_Negative": 0.4966711051930759,
+  "precision_Neutral": 0.37401129943502825,
+  "recall_Neutral": 0.2848537005163511,
+  "f1_Neutral": 0.323400097703957,
+  "precision_Positive": 0.7919219423644203,
+  "recall_Positive": 0.8613030602171767,
+  "f1_Positive": 0.825156637900461,
+  "confusion_matrix": [
+    [
+      373,
+      159,
+      258
+    ],
+    [
+      172,
+      331,
+      659
+    ],
+    [
+      167,
+      395,
+      3490
+    ]
+  ],
+  "test_loss": 0.92290168651178,
+  "best_epoch": 14
+}

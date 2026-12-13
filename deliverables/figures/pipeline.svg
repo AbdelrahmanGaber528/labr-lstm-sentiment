@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="380" viewBox="0 0 2000 380" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+  <title id="title">LABR sentiment analysis pipeline</title>
+  <desc id="desc">Eight steps from Goodreads reviews to one final test evaluation, with model selection on validation macro-F1.</desc>
+  <rect width="2000" height="380" fill="white"/>
+  <text x="50" y="64" fill="#1F3A5F" font-size="42" font-weight="700">LABR sentiment analysis pipeline</text>
+  <g>
+  <rect x="50" y="103" width="188" height="228" rx="5" fill="white" stroke="#E6E9EE" stroke-width="2"/>
+  <rect x="50" y="103" width="188" height="54" rx="5" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="66" y="138" fill="white" font-size="25" font-weight="650">LABR reviews</text>
+  <text x="66" y="195" fill="#20252C" font-size="21" font-weight="400">Goodreads</text>
+  <text x="66" y="223" fill="#20252C" font-size="21" font-weight="400">1–5 stars</text>
+  </g>
+  <path d="M243 216 L264 216 M257.636 222.364 L264 216 L257.636 209.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+  <rect x="268" y="103" width="213" height="228" rx="5" fill="white" stroke="#E6E9EE" stroke-width="2"/>
+  <rect x="268" y="103" width="213" height="54" rx="5" fill="#E6E9EE" stroke="none" stroke-width="1"/>
+  <text x="284" y="138" fill="#1F3A5F" font-size="25" font-weight="650">Stars → classes</text>
+  <text x="284" y="195" fill="#20252C" font-size="21" font-weight="400">1–2  Negative</text>
+  <text x="284" y="223" fill="#20252C" font-size="21" font-weight="400">3  Neutral</text>
+  <text x="284" y="251" fill="#20252C" font-size="21" font-weight="400">4–5  Positive</text>
+  </g>
+  <path d="M486 216 L507 216 M500.636 222.364 L507 216 L500.636 209.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+  <rect x="511" y="103" width="234" height="228" rx="5" fill="white" stroke="#E6E9EE" stroke-width="2"/>
+  <rect x="511" y="103" width="234" height="54" rx="5" fill="#E6E9EE" stroke="none" stroke-width="1"/>
+  <text x="527" y="138" fill="#1F3A5F" font-size="25" font-weight="650">Data split</text>
+  <text x="527" y="195" fill="#20252C" font-size="21" font-weight="400">Train  48,080</text>
+  <text x="527" y="223" fill="#20252C" font-size="21" font-weight="400">Validation  6,001</text>
+  <text x="527" y="251" fill="#20252C" font-size="21" font-weight="400">Test  6,004</text>
+  <text x="527" y="279" fill="#20252C" font-size="21" font-weight="400">Duplicates removed</text>
+  <text x="527" y="307" fill="#20252C" font-size="21" font-weight="400">across splits</text>
+  </g>
+  <path d="M750 216 L771 216 M764.636 222.364 L771 216 L764.636 209.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+  <rect x="775" y="103" width="320" height="228" rx="5" fill="white" stroke="#E6E9EE" stroke-width="2"/>
+  <rect x="775" y="103" width="320" height="54" rx="5" fill="#E6E9EE" stroke="none" stroke-width="1"/>
+  <text x="791" y="138" fill="#1F3A5F" font-size="25" font-weight="650">Cleaning</text>
+  <text x="791" y="195" fill="#20252C" font-size="21" font-weight="400">URLs → placeholder word</text>
+  <text x="791" y="223" fill="#20252C" font-size="21" font-weight="400">Remove diacritics, emojis,</text>
+  <text x="791" y="251" fill="#20252C" font-size="21" font-weight="400">punctuation and symbols</text>
+  <text x="791" y="279" fill="#20252C" font-size="21" font-weight="400">Remove stopwords</text>
+  <text x="791" y="307" fill="#20252C" font-size="21" font-weight="400">Keep negation words</text>
+  </g>
+  <path d="M1100 216 L1121 216 M1114.64 222.364 L1121 216 L1114.64 209.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+  <rect x="1125" y="103" width="192" height="228" rx="5" fill="white" stroke="#E6E9EE" stroke-width="2"/>
+  <rect x="1125" y="103" width="192" height="54" rx="5" fill="#E6E9EE" stroke="none" stroke-width="1"/>
+  <text x="1141" y="138" fill="#1F3A5F" font-size="25" font-weight="650">Tokens</text>
+  <text x="1141" y="195" fill="#20252C" font-size="21" font-weight="400">Words or</text>
+  <text x="1141" y="223" fill="#20252C" font-size="21" font-weight="400">SentencePiece</text>
+  <text x="1141" y="251" fill="#20252C" font-size="21" font-weight="400">sub-word pieces</text>
+  </g>
+  <path d="M1322 216 L1343 216 M1336.64 222.364 L1343 216 L1336.64 209.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+  <rect x="1347" y="103" width="150" height="228" rx="5" fill="white" stroke="#E6E9EE" stroke-width="2"/>
+  <rect x="1347" y="103" width="150" height="54" rx="5" fill="#E6E9EE" stroke="none" stroke-width="1"/>
+  <text x="1363" y="138" fill="#1F3A5F" font-size="25" font-weight="650">BiLSTM</text>
+  <text x="1363" y="195" fill="#20252C" font-size="21" font-weight="400">Train on the</text>
+  <text x="1363" y="223" fill="#20252C" font-size="21" font-weight="400">training split</text>
+  </g>
+  <path d="M1502 216 L1523 216 M1516.64 222.364 L1523 216 L1516.64 209.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+  <rect x="1527" y="103" width="224" height="228" rx="5" fill="white" stroke="#E6E9EE" stroke-width="2"/>
+  <rect x="1527" y="103" width="224" height="54" rx="5" fill="#E6E9EE" stroke="none" stroke-width="1"/>
+  <text x="1543" y="138" fill="#1F3A5F" font-size="25" font-weight="650">Model selection</text>
+  <text x="1543" y="195" fill="#20252C" font-size="21" font-weight="400">Choose using</text>
+  <text x="1543" y="223" fill="#20252C" font-size="21" font-weight="400">validation macro-F1</text>
+  </g>
+  <path d="M1756 216 L1777 216 M1770.64 222.364 L1777 216 L1770.64 209.636" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g>
+  <rect x="1781" y="103" width="169" height="228" rx="5" fill="white" stroke="#E6E9EE" stroke-width="2"/>
+  <rect x="1781" y="103" width="169" height="54" rx="5" fill="#1F3A5F" stroke="none" stroke-width="1"/>
+  <text x="1797" y="138" fill="white" font-size="25" font-weight="650">Final test</text>
+  <text x="1797" y="195" fill="#20252C" font-size="21" font-weight="400">Evaluate on the</text>
+  <text x="1797" y="223" fill="#20252C" font-size="21" font-weight="400">test set once</text>
+  </g>
+</svg>

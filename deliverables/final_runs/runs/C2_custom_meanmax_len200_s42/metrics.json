@@ -1,0 +1,100 @@
+{
+  "best_epoch": 14,
+  "best": {
+    "accuracy": 0.7118813531078154,
+    "macro_f1": 0.5618990605692803,
+    "precision_Negative": 0.6183206106870229,
+    "recall_Negative": 0.41168996188055906,
+    "f1_Negative": 0.494279176201373,
+    "precision_Neutral": 0.3904179408766565,
+    "recall_Neutral": 0.3290378006872852,
+    "f1_Neutral": 0.3571095571095571,
+    "precision_Positive": 0.7929270462633452,
+    "recall_Positive": 0.8802469135802469,
+    "f1_Positive": 0.8343084483969109,
+    "confusion_matrix": [
+      [
+        324,
+        207,
+        256
+      ],
+      [
+        106,
+        383,
+        675
+      ],
+      [
+        94,
+        391,
+        3565
+      ]
+    ]
+  },
+  "last_epoch": 20,
+  "last": {
+    "accuracy": 0.7103816030661556,
+    "macro_f1": 0.553523377781426,
+    "precision_Negative": 0.5848056537102474,
+    "recall_Negative": 0.420584498094028,
+    "f1_Negative": 0.4892830746489283,
+    "precision_Neutral": 0.38470066518847007,
+    "recall_Neutral": 0.2981099656357388,
+    "f1_Neutral": 0.33591481122942884,
+    "precision_Positive": 0.7908669755129054,
+    "recall_Positive": 0.8851851851851852,
+    "f1_Positive": 0.835372247465921,
+    "confusion_matrix": [
+      [
+        331,
+        203,
+        253
+      ],
+      [
+        122,
+        347,
+        695
+      ],
+      [
+        113,
+        352,
+        3585
+      ]
+    ]
+  },
+  "params": 1380355,
+  "vocab_size": 10002,
+  "train_minutes": 11.705938824017842,
+  "pretrained_coverage": null,
+  "args": {
+    "name": "C2_custom_meanmax_len200",
+    "note": "improved: stemming + mean/max pooling + max length 200; seed 42",
+    "seed": 42,
+    "mode": "custom",
+    "subword": 0,
+    "subword_type": "unigram",
+    "keep_negations": true,
+    "dedup": true,
+    "max_len": 200,
+    "vocab_size": 10000,
+    "min_freq": 1,
+    "embed_dim": 128,
+    "hidden": 64,
+    "layers": 1,
+    "dropout": 0.3,
+    "packing": true,
+    "spatial_dropout": true,
+    "pooling": "mean_max",
+    "pretrained": null,
+    "freeze_embedding": false,
+    "optimizer": "adam",
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "batch": 32,
+    "epochs": 20,
+    "patience": 0,
+    "class_weights": false,
+    "grad_clip": 0.0,
+    "threads": 0,
+    "limit": 0
+  }
+}
