@@ -3,6 +3,7 @@ from nltk.stem.isri import ISRIStemmer
 from nltk.corpus import stopwords
 from nltk.tokenize import RegexpTokenizer
 
+nltk.download("stopwords", quiet=True)
 
 TOKENIZER = RegexpTokenizer(pattern=r"\S+")
 

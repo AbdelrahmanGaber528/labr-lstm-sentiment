@@ -2,6 +2,8 @@ import re
 from nltk.corpus import stopwords
 from nltk.tokenize import RegexpTokenizer
 
+nltk.download("stopwords", quiet=True)
+
 TOKENIZER = RegexpTokenizer(pattern=r"\S+")
 
 ARABIC_STOPWORDS: set[str] = set[str](stopwords.words("arabic"))
