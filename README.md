@@ -205,6 +205,9 @@ Notebook: `sentiment-analysis-labr-dl-kaggle.ipynb`
 4. Run all cells in order. Training runs for 20 epochs.
 5. When training ends, the checkpoint `bilstm_labr_model.pt` is written to `/kaggle/working`. Download it from the output files.
 
+### Option 3: Deployment Demo
+link to demo : https://book-reviews-sentiment-analysis.streamlit.app/
+
 ## Quick test
 
 After installation, check that everything works with the three sample reviews used by the app:
