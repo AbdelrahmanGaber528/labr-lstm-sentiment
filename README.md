@@ -2,6 +2,8 @@
 
 A PyTorch BiLSTM that classifies Arabic book reviews into three classes: negative, neutral and positive. The project re-implements a published BiLSTM sentiment model (originally built for Indonesian e-commerce reviews), applies it to the LABR dataset, and compares the paper's preprocessing with a custom Arabic preprocessing pipeline. It includes a Streamlit web app, a `predict()` function that can be called from any script, and the experiment log and report.
 
+Report Link : https://docs.google.com/document/d/1dRs8nkwqMQ_78YPmgNIg3QcdFcb3TgI6zWY10oe6A2k/edit?usp=sharing
+
 ## Contents
 
 - [Overview](#overview)
